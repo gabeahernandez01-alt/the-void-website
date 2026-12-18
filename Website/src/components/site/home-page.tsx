@@ -117,7 +117,8 @@ export function HomePage() {
               <h2 className="mt-2 font-display text-4xl uppercase xl:text-5xl">{next.name}</h2>
               <p className="mt-3 font-mono text-xs uppercase tracking-widest text-muted">
                 {nextWhen?.stamp}
-                {nextWhen?.time ? ` · ${nextWhen.time}` : ""} · {next.venue}
+                {nextWhen?.time ? ` · ${nextWhen.time}` : ""}
+                {next.venue !== "UNKNOWN" ? ` · ${next.venue}` : ""}
               </p>
               <div className="mt-5">
                 <Countdown iso={next.start} />

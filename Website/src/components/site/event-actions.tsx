@@ -62,7 +62,7 @@ function googleCalendarUrl(event: EventRecord, lang: Lang, ticketsLabel: string)
   ]
     .filter(Boolean)
     .join("\n\n");
-  const location = event.address ?? [event.venue, event.city].filter(Boolean).join(", ");
+  const location = event.address ?? [event.venue === "UNKNOWN" ? "" : event.venue, event.city].filter(Boolean).join(", ");
   const url = new URL("https://calendar.google.com/calendar/render");
   url.searchParams.set("action", "TEMPLATE");
   url.searchParams.set("text", event.name);
@@ -87,7 +87,7 @@ function utcIcsDate(iso: string) {
 
 function calendarFile(event: EventRecord, lang: Lang, ticketsLabel: string) {
   const url = eventUrl(event);
-  const location = event.address ?? [event.venue, event.city].filter(Boolean).join(", ");
+  const location = event.address ?? [event.venue === "UNKNOWN" ? "" : event.venue, event.city].filter(Boolean).join(", ");
   const details = [
     event.summary[lang],
     event.ticketUrl ? `${ticketsLabel}: ${event.ticketUrl}` : "",

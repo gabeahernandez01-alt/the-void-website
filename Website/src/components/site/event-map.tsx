@@ -16,7 +16,7 @@ export function EventMap({ event }: { event: EventRecord }) {
           <MapPin aria-hidden="true" className="size-4" />
           {t("mapLocation")}
         </p>
-        <p className="mt-3 font-display text-3xl uppercase text-fg">{event.venue}</p>
+        {event.venue !== "UNKNOWN" && <p className="mt-3 font-display text-3xl uppercase text-fg">{event.venue}</p>}
         {event.address && <p className="mt-2 text-sm text-muted">{event.address}</p>}
         {event.mapQuery ? (
           <a

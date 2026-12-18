@@ -85,7 +85,9 @@ export function EventCard({ event, featured = false }: { event: EventRecord; fea
       : event.ticketUrl?.includes("shows.link")
         ? t("viaShow")
         : null;
-  const location = [event.venue, event.city].filter((place): place is string => Boolean(place)).join(" · ");
+  const location = [event.venue === "UNKNOWN" ? "" : event.venue, event.city]
+    .filter((place): place is string => Boolean(place))
+    .join(" · ");
 
   return (
     <article className={cn("group border border-line bg-dim", featured && "md:grid md:grid-cols-12")}>
@@ -97,8 +99,8 @@ export function EventCard({ event, featured = false }: { event: EventRecord; fea
               controls
               playsInline
               preload="metadata"
-              width={1440}
-              height={1800}
+              width={1080}
+              height={1920}
               className="block h-auto max-h-[68svh] w-auto max-w-full object-contain"
             >
               <source src={event.video} type="video/mp4" />
@@ -152,7 +154,7 @@ export function EventCard({ event, featured = false }: { event: EventRecord; fea
             </Link>
           </h2>
           <p className="mt-3 font-mono text-xs uppercase tracking-widest text-muted">
-            {when.day}{when.time ? ` · ${when.time}` : ""}{endTime} · {location}
+            {when.day}{when.time ? ` · ${when.time}` : ""}{endTime}{location ? ` · ${location}` : ""}
           </p>
         </div>
         <p className="max-w-xl text-sm text-muted">{event.summary[lang]}</p>

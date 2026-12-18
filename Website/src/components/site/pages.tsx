@@ -333,8 +333,8 @@ export function EventPage({ event }: { event: EventRecord }) {
                 controls
                 playsInline
                 preload="metadata"
-                width={1440}
-                height={1800}
+                width={1080}
+                height={1920}
                 className="h-auto max-h-[68svh] w-auto max-w-full bg-bg object-contain"
               >
                 <source src={event.video} type="video/mp4" />

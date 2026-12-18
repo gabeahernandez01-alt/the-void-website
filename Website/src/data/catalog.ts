@@ -720,6 +720,53 @@ gallery: [
     },
     links: [],
   },
+  {
+    id: "first-rave-2027",
+    name: "SAVE THE DATE — 23.01.27",
+    start: "2027-01-23T12:00:00-06:00",
+    timeKnown: false,
+    venue: "UNKNOWN",
+    artists: [],
+    genres: [],
+    status: "confirmed",
+    video: "/media/events/2027-01-23-save-the-date.mp4",
+    videoLabel: {
+      es: "Video Save the Date del primer rave de 2027, el 23 de enero.",
+      en: "Save the date video for the first rave of 2027, on January 23.",
+    },
+    description: {
+      intro: {
+        es: "El primer rave de 2027 ya tiene fecha.",
+        en: "The first rave of 2027 has a date.",
+      },
+      paragraphs: [
+        {
+          es: "Aparta el **23 de enero**. Una nueva frecuencia está por llegar y el primer rave del año ya empieza a sentirse. La señal completa llega el **2 de enero**; por ahora, guarda la fecha.",
+          en: "Save **January 23**. A new frequency is on its way, and the first rave of the year is already in the air. The full signal arrives on **January 2**; for now, save the date.",
+        },
+      ],
+      detailsHeading: { es: "APARTA LA FECHA", en: "SAVE THE DATE" },
+      details: [
+        {
+          label: { es: "Fecha", en: "Date" },
+          value: { es: "Sábado 23 de enero de 2027", en: "Saturday, January 23, 2027" },
+        },
+        {
+          label: { es: "Más información", en: "More information" },
+          value: { es: "2 de enero de 2027", en: "January 2, 2027" },
+        },
+      ],
+      closing: [
+        { es: "23.01.27", en: "23.01.27" },
+        { es: "La primera señal del año.", en: "The first signal of the year." },
+      ],
+    },
+    summary: {
+      es: "El primer rave de 2027 llega el 23 de enero. Guarda la fecha; más información el 2 de enero.",
+      en: "The first rave of 2027 lands on January 23. Save the date; more information on January 2.",
+    },
+    links: [],
+  },
 ];
 
 export const media: MediaItem[] = [
