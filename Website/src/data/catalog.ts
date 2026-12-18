@@ -586,7 +586,7 @@ gallery: [
     es: "Frenchie El Tiezo encabezó una alineación especial junto a Angello, Bri, Gaby Silva, Hugø y un B2B especial.",
     en: "Frenchie El Tiezo headlined a special lineup alongside Angello, Bri, Gaby Silva, Hugø and a special B2B.",
   },
-  genres: ["Techno", "Hard Techno"],
+  genres: ["Schranz", "Industrial", "Hard Techno", "Psytrance"],
   status: "ended",
   age: "18+",
   image: "/media/events/The%20Possession/IMG_4522.webp",
@@ -637,7 +637,7 @@ gallery: [
     mapQuery: "Ex-Teatro del Pueblo, Feria Internacional de Yucatán Xmatkuil, Yucatán, México",
     city: "Xmatkuil",
     artists: ["GABY SILVA", "MIKA", "BRI", "RUNTIME TERROR"],
-    genres: [],
+    genres: ["Techno", "Hard Techno", "Schranz"],
     status: "confirmed",
     access: { es: "Gratuito", en: "Free entry" },
     image: "/media/xmatkuil-2026.jpg",
@@ -683,7 +683,7 @@ gallery: [
       es: "Shanti Clasing mezcla frente al público durante su ALL NIGHT LONG en Mérida.",
       en: "Shanti Clasing mixes before the crowd during her ALL NIGHT LONG set in Mérida.",
     },
-    genres: [],
+    genres: ["Techno", "Industrial", "Schranz", "Hard Techno"],
     status: "ended",
     description: {
       intro: {
@@ -727,7 +727,7 @@ gallery: [
     timeKnown: false,
     venue: "UNKNOWN",
     artists: [],
-    genres: [],
+    genres: ["Hardgroove", "Hypnotic Techno"],
     status: "confirmed",
     video: "/media/events/2027-01-23-save-the-date.mp4",
     videoLabel: {
