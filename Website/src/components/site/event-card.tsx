@@ -40,12 +40,12 @@ function renderInlineEmphasis(content: string) {
   });
 }
 
-export function EventDescription({ description }: { description: EventDescriptionData }) {
+export function EventDescription({ description, hideIntro = false }: { description: EventDescriptionData; hideIntro?: boolean }) {
   const { lang } = useI18n();
 
   return (
     <div className="mt-5 max-w-2xl space-y-5 text-sm leading-relaxed text-muted sm:text-base">
-      <p>{renderInlineEmphasis(description.intro[lang])}</p>
+      {!hideIntro && <p>{renderInlineEmphasis(description.intro[lang])}</p>}
       {description.paragraphs.map((paragraph, index) => (
         <p key={`paragraph-${index}`}>{renderInlineEmphasis(paragraph[lang])}</p>
       ))}

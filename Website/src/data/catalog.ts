@@ -12,6 +12,7 @@ export type LocaleText = { es: string; en: string };
 export type EventLink = { label: string; href: string };
 export type EventDescription = {
   intro: LocaleText;
+  introAboveTitle?: boolean;
   paragraphs: LocaleText[];
   detailsHeading: LocaleText;
   details: { label: LocaleText; value: LocaleText }[];
@@ -722,48 +723,76 @@ gallery: [
   },
   {
     id: "first-rave-2027",
-    name: "SAVE THE DATE — 23.01.27",
+    name: "THE SIXTH SENSE",
     start: "2027-01-23T12:00:00-06:00",
     timeKnown: false,
     venue: "UNKNOWN",
+    city: "Mérida",
     artists: [],
     genres: ["Hardgroove", "Hypnotic Techno"],
-    status: "confirmed",
+    status: "tickets",
+    ticketUrl: "https://shows.link/the-sixth-sense/tickets",
+    ticketSaleNote: {
+      es: "BOLETOS EARLY BIRD DISPONIBLES",
+      en: "EARLY BIRD TICKETS AVAILABLE",
+    },
     video: "/media/events/2027-01-23-save-the-date.mp4",
     videoLabel: {
-      es: "Video Save the Date del primer rave de 2027, el 23 de enero.",
-      en: "Save the date video for the first rave of 2027, on January 23.",
+      es: "Video Save the Date de THE SIXTH SENSE, el 23 de enero de 2027 en Mérida, Yucatán.",
+      en: "THE SIXTH SENSE save the date video, January 23, 2027 in Mérida, Yucatán.",
     },
     description: {
       intro: {
-        es: "El primer rave de 2027 ya tiene fecha.",
-        en: "The first rave of 2027 has a date.",
+        es: "THE VØID presents",
+        en: "THE VØID presents",
       },
+      introAboveTitle: true,
       paragraphs: [
         {
-          es: "Aparta el **23 de enero**. Una nueva frecuencia está por llegar y el primer rave del año ya empieza a sentirse. La señal completa llega el **2 de enero**; por ahora, guarda la fecha.",
-          en: "Save **January 23**. A new frequency is on its way, and the first rave of the year is already in the air. The full signal arrives on **January 2**; for now, save the date.",
+          es: "**23.01.2027 · MÉRIDA, YUCATÁN**",
+          en: "**23.01.2027 · MÉRIDA, YUCATÁN**",
+        },
+        {
+          es: "Una nueva percepción. Una nueva frecuencia. El comienzo de otro ciclo.",
+          en: "A new perception. A new frequency. The beginning of another cycle.",
+        },
+        {
+          es: "Después de explorar señales, dimensiones y elementos, THE VØID retoma su narrativa con un nuevo capítulo: **THE SIXTH SENSE**.",
+          en: "After exploring signals, dimensions and elements, THE VØID returns to its narrative with a new chapter: **THE SIXTH SENSE**.",
+        },
+        {
+          es: "Una experiencia donde la música, la luz y el movimiento convergen para llevarnos más allá de lo que conocemos. Una noche dedicada a los sonidos hipnóticos, el hardgroove y las frecuencias que conectan cuerpo y percepción.",
+          en: "An experience where music, light and movement converge, taking us beyond what we know. A night devoted to hypnotic sounds, hardgroove and frequencies that connect body and perception.",
+        },
+        {
+          es: "El primer encuentro de un nuevo año. El siguiente capítulo de nuestra historia.",
+          en: "The first gathering of a new year. The next chapter in our story.",
         },
       ],
-      detailsHeading: { es: "APARTA LA FECHA", en: "SAVE THE DATE" },
+      detailsHeading: { es: "INFORMACIÓN DEL EVENTO", en: "EVENT INFORMATION" },
       details: [
         {
           label: { es: "Fecha", en: "Date" },
           value: { es: "Sábado 23 de enero de 2027", en: "Saturday, January 23, 2027" },
         },
         {
-          label: { es: "Más información", en: "More information" },
-          value: { es: "2 de enero de 2027", en: "January 2, 2027" },
+          label: { es: "Lineup", en: "Lineup" },
+          value: { es: "TBA", en: "TBA" },
+        },
+        {
+          label: { es: "Sede", en: "Venue" },
+          value: { es: "TBA", en: "TBA" },
         },
       ],
       closing: [
-        { es: "23.01.27", en: "23.01.27" },
-        { es: "La primera señal del año.", en: "The first signal of the year." },
+        { es: "SAVE THE DATE — 23.01.27", en: "SAVE THE DATE — 23.01.27" },
+        { es: "The signal continues.", en: "The signal continues." },
+        { es: "THE VØID.", en: "THE VØID." },
       ],
     },
     summary: {
-      es: "El primer rave de 2027 llega el 23 de enero. Guarda la fecha; más información el 2 de enero.",
-      en: "The first rave of 2027 lands on January 23. Save the date; more information on January 2.",
+      es: "THE VØID presenta THE SIXTH SENSE el 23.01.2027 en Mérida, Yucatán. Una nueva percepción, una nueva frecuencia y el comienzo de otro ciclo.",
+      en: "THE VØID presents THE SIXTH SENSE on 23.01.2027 in Mérida, Yucatán. A new perception, a new frequency, and the beginning of another cycle.",
     },
     links: [],
   },

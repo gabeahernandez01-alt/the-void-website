@@ -365,9 +365,14 @@ export function EventPage({ event }: { event: EventRecord }) {
           )}
           <div className="lg:col-span-7">
             <StatusMark event={event} />
-            <h1 className="mt-3 font-display text-5xl uppercase sm:text-7xl">{event.name}</h1>
+            {event.description?.introAboveTitle && (
+              <p className="mt-3 font-mono text-xs uppercase tracking-widest text-acid">{event.description.intro[lang]}</p>
+            )}
+            <h1 className={cn("font-display text-5xl uppercase sm:text-7xl", event.description?.introAboveTitle ? "mt-2" : "mt-3")}>
+              {event.name}
+            </h1>
             {event.description ? (
-              <EventDescription description={event.description} />
+              <EventDescription description={event.description} hideIntro={event.description.introAboveTitle} />
             ) : (
               <p className="mt-4 max-w-xl text-muted">{event.summary[lang]}</p>
             )}
