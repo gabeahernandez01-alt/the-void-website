@@ -12,10 +12,9 @@ export type LocaleText = { es: string; en: string };
 export type EventLink = { label: string; href: string };
 export type EventDescription = {
   intro: LocaleText;
-  introAboveTitle?: boolean;
   paragraphs: LocaleText[];
-  detailsHeading: LocaleText;
-  details: { label: LocaleText; value: LocaleText }[];
+  detailsHeading?: LocaleText;
+  details?: { label: LocaleText; value: LocaleText }[];
   closing: LocaleText[];
 };
 
@@ -743,15 +742,10 @@ gallery: [
     },
     description: {
       intro: {
-        es: "THE VØID presents",
-        en: "THE VØID presents",
+        es: "**23.01.2027 · MÉRIDA, YUCATÁN**",
+        en: "**23.01.2027 · MÉRIDA, YUCATÁN**",
       },
-      introAboveTitle: true,
       paragraphs: [
-        {
-          es: "**23.01.2027 · MÉRIDA, YUCATÁN**",
-          en: "**23.01.2027 · MÉRIDA, YUCATÁN**",
-        },
         {
           es: "Una nueva percepción. Una nueva frecuencia. El comienzo de otro ciclo.",
           en: "A new perception. A new frequency. The beginning of another cycle.",
@@ -768,20 +762,9 @@ gallery: [
           es: "El primer encuentro de un nuevo año. El siguiente capítulo de nuestra historia.",
           en: "The first gathering of a new year. The next chapter in our story.",
         },
-      ],
-      detailsHeading: { es: "INFORMACIÓN DEL EVENTO", en: "EVENT INFORMATION" },
-      details: [
         {
-          label: { es: "Fecha", en: "Date" },
-          value: { es: "Sábado 23 de enero de 2027", en: "Saturday, January 23, 2027" },
-        },
-        {
-          label: { es: "Lineup", en: "Lineup" },
-          value: { es: "TBA", en: "TBA" },
-        },
-        {
-          label: { es: "Sede", en: "Venue" },
-          value: { es: "TBA", en: "TBA" },
+          es: "**LINEUP:** TBA\n**VENUE:** TBA",
+          en: "**LINEUP:** TBA\n**VENUE:** TBA",
         },
       ],
       closing: [
@@ -791,8 +774,8 @@ gallery: [
       ],
     },
     summary: {
-      es: "THE VØID presenta THE SIXTH SENSE el 23.01.2027 en Mérida, Yucatán. Una nueva percepción, una nueva frecuencia y el comienzo de otro ciclo.",
-      en: "THE VØID presents THE SIXTH SENSE on 23.01.2027 in Mérida, Yucatán. A new perception, a new frequency, and the beginning of another cycle.",
+      es: "Una nueva percepción. Una nueva frecuencia. El comienzo de otro ciclo. 23.01.2027 · MÉRIDA, YUCATÁN.",
+      en: "A new perception. A new frequency. The beginning of another cycle. 23.01.2027 · MÉRIDA, YUCATÁN.",
     },
     links: [],
   },
